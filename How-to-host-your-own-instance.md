@@ -2,16 +2,16 @@
 
 ### Docker
 
-Simply pull the image and you're ready to go!
+Simply pull the image, start it and you're ready to go!
 
 ```bash
-docker pull myzel394/novoiceplease-server:latest
+docker run myzel394/novoiceplease-server:latest
 ```
 
 The exported port is `5612`, if you want to use a different port for your machine, use the `--port` argument.
 
 ```bash
-docker pull myzel394/novoiceplease-server:latest --port 8000:5612
+docker run myzel394/novoiceplease-server:latest --port 8000:5612
 ```
 
 ### Manual
