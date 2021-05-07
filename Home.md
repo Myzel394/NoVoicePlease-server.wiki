@@ -1,4 +1,4 @@
 Welcome to the NoVoicePlease-server wiki!
 
-* How to host your own instance
+* [How to host your own instance](https://github.com/Myzel394/NoVoicePlease-server/wiki/How-to-host-your-own-instance)
 * Add your instance to the public list
