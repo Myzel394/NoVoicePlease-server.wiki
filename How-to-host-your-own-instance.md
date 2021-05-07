@@ -23,3 +23,15 @@ Setting up an own instance manually needs you [to install Python](https://www.go
 3. Run it! `uvicorn main:app --port 5612`
 
 ## Configuration
+
+Most of the settings can be configured via environmental variables. They all must start with "NVP_".
+
+| Variable name             	| Expected type                                       	| Default value                                                	| Description                                    	|
+|---------------------------	|-----------------------------------------------------	|--------------------------------------------------------------	|------------------------------------------------	|
+| NVP_OUTPUT_FOLDER         	| str / path                                          	| `"./static/output"`                                          	|                                                	|
+| NVP_SEGMENTS_API_URL      	| str / url                                           	| `"https://sponsor.ajay.app/api/skipSegments"`                	| Link to [Sponsorblock's](https://sponsor.ajay.app/) segments' fetch endpoint 	|
+| NVP_SEGMENTS_CATEGORIES   	| List[str] / List of categories separated with comma 	| `"sponsor,intro,outro,selfpromo,interaction,music_offtopic"` 	| The categories ([See available categories](https://github.com/ajayyy/SponsorBlock/wiki/Segment-Categories)) that should be skipped over     	|
+| NVP_DEFAULT_AUDIO_QUALITY 	| int                                                 	| `320`                                                        	|                                                	|
+| NVP_MIN_AUDIO_QUALITY     	| int                                                 	| `65`                                                         	|                                                	|
+| NVP_MAX_AUDIO_QUALITY     	| int                                                 	| `320`                                                        	|                                                	|
+| NVP_DEFAULT_SKIP_SEGMENTS 	| bool                                                	| `true`                                                       	| Whether segments should be skipped by default  	|
