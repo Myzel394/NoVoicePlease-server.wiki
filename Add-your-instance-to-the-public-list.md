@@ -10,3 +10,5 @@ url: <your_url>
 name: <a_unique_name>
 use_ddos_protection: <whether_or_not_you're_using_a_ddos_protection>
 ```
+
+We will take a look at your instance and add it to the public list :)
