@@ -11,7 +11,7 @@ docker run myzel394/novoiceplease-server:latest
 The exported port is `5612`, if you want to use a different port for your machine, use the `--port` argument.
 
 ```bash
-docker run myzel394/novoiceplease-server:latest --port 8000:5612
+docker run --port 8000:5612 myzel394/novoiceplease-server:latest
 ```
 
 ### Manual
